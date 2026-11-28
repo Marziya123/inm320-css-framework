@@ -1,0 +1,152 @@
+/* colours from figma design */
+:root {
+    --teal: #4fd1c5;
+    --page-bg: #f8f9fa;
+    --green: #48bb78;
+    --red: #e53e3e;
+}
+
+/* base styles (mobile first) */
+body {
+    background-color: var(--page-bg);
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+/* white rounded block used for every content area */
+.card-box {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 1rem;
+}
+
+.stat {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.up {
+    color: var(--green);
+    font-size: 0.8rem;
+}
+
+.down {
+    color: var(--red);
+    font-size: 0.8rem;
+}
+
+/* small teal square icon in the statistics row */
+.icon-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background-color: var(--teal);
+    color: #fff;
+    font-size: 1.1rem;
+}
+
+/* small round member picture in the projects table */
+.avatar {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin-right: -6px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    background-color: #a0aec0;
+}
+
+/* sidebar sits on top on mobile */
+.sidebar {
+    background-color: #fff;
+}
+
+.sidebar-heading {
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+/* teal circle icons in the sidebar */
+.icon-circle {
+    display: inline-flex;
+    width: 24px;
+    height: 24px;
+    margin-right: 0.5rem;
+    border-radius: 50%;
+    background-color: var(--teal);
+    color: #fff;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+}
+
+/* colored square icons for orders list */
+.order-icon {
+    display: inline-flex;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    color: #fff;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+}
+
+.link-teal {
+    color: var(--teal);
+}
+
+/* changes to default bootstrap design */
+.btn-teal {
+    background-color: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+}
+
+.btn-teal:hover {
+    background-color: #38b2a6;
+    color: #fff;
+}
+
+.nav-link {
+    color: #718096;
+    font-size: 0.9rem;
+    padding: 0.5rem;
+}
+
+.nav-link.active {
+    background-color: #fff;
+    color: #2d3748;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.progress {
+    height: 4px;
+    background-color: #edf2f7;
+}
+
+.progress-bar {
+    background-color: var(--teal);
+}
+
+/* progress bar widths (kept here so there is no css in the html) */
+.bar-10 { width: 10%; }
+.bar-25 { width: 25%; }
+.bar-40 { width: 40%; }
+.bar-60 { width: 60%; }
+.bar-80 { width: 80%; }
+.bar-90 { width: 90%; }
+.bar-100 { width: 100%; }
+
+/* large screens - 992px and up */
+@media (min-width: 992px) {
+    /* sidebar becomes a full height column on the left */
+    .sidebar {
+        min-height: 100vh;
+        background-color: var(--page-bg);
+    }
+}
